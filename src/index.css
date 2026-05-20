@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg: #08080a;
+    --surface: #141418;
+    --line: #2d2d35;
+    --accent: #c5a059;
+    --tech: #00d4ff;
+    --danger: #ff4d4d;
+    --text: #e0e0e6;
+    --text-muted: #888891;
+    --f-sans: 'Inter', system-ui, -apple-system, sans-serif;
+    --f-mono: 'JetBrains Mono', 'Courier New', monospace;
+  }
+
+  body {
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: var(--f-sans);
+    min-height: 100vh;
+  }
+}
+
+/* Custom interactive scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #08080a;
+}
+::-webkit-scrollbar-thumb {
+  background: #2d2d35;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #c5a059;
+}
+
+/* Elegant geometric layout patterns */
+.geo-border {
+  border: 1px solid var(--line);
+}
+
+.geo-gradient-header {
+  background: linear-gradient(to right, #0d0d0f, #141418);
+}
+
+.text-mono {
+  font-family: var(--f-mono);
+}
+
+.glow-accent {
+  box-shadow: 0 0 15px rgba(197, 160, 89, 0.15);
+}
+
+.glow-tech {
+  box-shadow: 0 0 15px rgba(0, 212, 255, 0.15);
+}
+
+.glow-danger {
+  box-shadow: 0 0 15px rgba(255, 77, 77, 0.15);
+}
